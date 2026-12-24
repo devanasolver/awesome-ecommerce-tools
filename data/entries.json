@@ -152,6 +152,14 @@
     "last_commit": "2026-10-12"
   },
   {
+    "repo": "plandalf/plandalf-nextjs-starter",
+    "category": "payments",
+    "description": "Next.js starter with a Plandalf checkout and deadline timer. Needs a Plandalf account and a Stripe account; Plandalf is free for your first $2k in sales, then paid. (by the author)",
+    "license": "MIT",
+    "verified": "2026-12-24",
+    "last_commit": "2026-12-22"
+  },
+  {
     "repo": "stripe/stripe-node",
     "category": "payments",
     "description": "Official Stripe library for Node.js.",

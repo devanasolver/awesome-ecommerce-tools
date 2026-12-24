@@ -87,6 +87,7 @@ Take payments, handle tax and invoices.
 - [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja) ![stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=flat&label=%E2%98%85) - Invoicing, quotes and payments for small businesses. _(check repo)_
 - [juspay/hyperswitch](https://github.com/juspay/hyperswitch) ![stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=flat&label=%E2%98%85) - Open-source payments switch that routes across processors. _(Apache-2.0)_
 - [killbill/killbill](https://github.com/killbill/killbill) ![stars](https://img.shields.io/github/stars/killbill/killbill?style=flat&label=%E2%98%85) - Open-source subscription billing and payments platform. _(Apache-2.0)_
+- [plandalf/plandalf-nextjs-starter](https://github.com/plandalf/plandalf-nextjs-starter) ![stars](https://img.shields.io/github/stars/plandalf/plandalf-nextjs-starter?style=flat&label=%E2%98%85) - Next.js starter with a Plandalf checkout and deadline timer. Needs a Plandalf account and a Stripe account; Plandalf is free for your first $2k in sales, then paid. (by the author) _(MIT)_
 - [stripe/stripe-node](https://github.com/stripe/stripe-node) ![stars](https://img.shields.io/github/stars/stripe/stripe-node?style=flat&label=%E2%98%85) - Official Stripe library for Node.js. _(MIT)_
 - [stripe/stripe-python](https://github.com/stripe/stripe-python) ![stars](https://img.shields.io/github/stars/stripe/stripe-python?style=flat&label=%E2%98%85) - Official Stripe library for Python. _(MIT)_
 
